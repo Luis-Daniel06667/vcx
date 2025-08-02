@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrador - Escaneo y Generación QR</title>
+  <link rel="stylesheet" href="Admin-panel.css">
+  <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📋 Panel Administrador</h1>
+
+    <section>
+      <h2>🎯 Escanear Código QR</h2>
+      <div id="reader"></div>
+      <button id="descargarLista">📥 Descargar lista</button>
+      <ul id="listaAsistencia"></ul>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>🔧 Crear Código QR</h2>
+      <form id="formQR">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="text" id="ruta" placeholder="Ruta" required>
+        <input type="text" id="region" placeholder="Región" required>
+        <button type="submit">Generar QR</button>
+      </form>
+      <div id="qrGenerado"></div>
+    </section>
+  </div>
+
+  <script src="Admin-panel.js"></script>
+</body>
+</html>
